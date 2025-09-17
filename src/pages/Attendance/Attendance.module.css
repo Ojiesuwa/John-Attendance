@@ -1,0 +1,149 @@
+.attendance {
+  width: 100%;
+  padding: 30px 20px 10px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  gap: 20px;
+  align-items: center;
+}
+
+.heading {
+  flex-shrink: 0;
+  width: 100%;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+  padding-bottom: 20px;
+}
+
+.heading h3 {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.main {
+  height: 100%;
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  /* gap: 20px; */
+  overflow: hidden;
+}
+.title {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  margin-bottom: 10px;
+}
+
+.title svg {
+  width: 25px;
+  height: 25px;
+  fill: var(--accent);
+
+  &:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+  }
+}
+
+.tableContent {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  height: 50px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  padding: 0 10px;
+}
+
+.tableHeading * {
+  color: #fff;
+}
+
+.tableHeading {
+  background-color: #222;
+  margin-bottom: 10px;
+}
+
+.tableItem {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 13px;
+}
+
+.tableHeading .tableItem {
+  border-right: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.tableHeading .tableItem:last-child {
+  border-right: none;
+}
+
+.tableSN {
+  width: 60px;
+  flex-shrink: 0;
+}
+
+.tableImage {
+  width: 100px;
+  flex-shrink: 0;
+}
+
+.tableImage img {
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  object-fit: cover;
+}
+
+.tableName {
+  width: 100%;
+}
+
+.tableMatric {
+  width: 150px;
+  flex-shrink: 0;
+}
+
+.tableDate {
+  width: 150px;
+  flex-shrink: 0;
+}
+
+.tableValueWrapper {
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.tableValueWrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.tableValue {
+  background-color: rgba(0, 0, 0, 0.04);
+  /* background-color: var(--accent); */
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+/* .tableValue .tableItem {
+  border-right: 1px solid rgba(0, 0, 0, 0.5);
+}
+
+.tableValue .tableItem:last-child {
+  border-right: none;
+} */
+
+.calendarInput {
+  font-size: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  font-weight: 300;
+  padding: 0 20px;
+}
+

@@ -1,0 +1,80 @@
+.eligibility {
+  width: 100%;
+  padding: 30px 20px 10px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  gap: 20px;
+  align-items: center;
+}
+
+.heading {
+  flex-shrink: 0;
+  width: 100%;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+  padding-bottom: 20px;
+}
+
+.heading h3 {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.main {
+  height: 100%;
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  /* gap: 20px; */
+  overflow: hidden;
+}
+
+.studentItem {
+  width: 100%;
+  height: 60px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.studentItem img {
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+}
+
+.studentItem .serial {
+  width: 10px;
+  flex-shrink: 0;
+}
+
+.studentItem .name {
+  width: 100%;
+  font-weight: 600;
+  font-size: 15px;
+  padding-left: 20px;
+}
+
+.studentItem .matric {
+  width: 100%;
+}
+
+.studentItem .percentageAttendance {
+  width: fit-content;
+  flex-shrink: 0;
+  background-color: rgb(32, 147, 17);
+  color: #ceffb1;
+  height: 30px;
+  padding: 0 20px;
+  font-size: 13px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}

@@ -1,0 +1,111 @@
+.addStudent {
+  width: 100vw;
+  height: 100svh;
+  position: fixed;
+
+  left: 0;
+  top: 0;
+
+  padding: 10px 20px;
+  z-index: 400;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.inActive {
+  background-color: rgba(0, 0, 0, 0);
+  backdrop-filter: blur(0);
+  pointer-events: none;
+}
+.active {
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(2px);
+}
+
+.main {
+  width: 100%;
+  max-width: 800px;
+  height: fit-content;
+  max-height: 500px;
+  background-color: #fff;
+  border-radius: 30px;
+  padding: 8px 0;
+}
+
+.activeMain {
+  transform: scaleY(100%);
+}
+
+.inActiveMain {
+  transform: scaleY(0);
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  padding: 0 30px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.heading svg {
+  stroke: rgba(0, 0, 0, 0.7);
+}
+
+.heading svg:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+  stroke: red;
+}
+.heading p {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.form {
+  width: 100%;
+  padding: 30px 30px;
+  display: flex;
+  gap: 30px;
+}
+.imageWrapper {
+  width: 35%;
+  height: 100%;
+  flex-shrink: 0;
+}
+
+.formWrapper {
+  width: 70%;
+  height: 100%;
+}
+
+.imageWrapper img {
+  border-radius: 20px;
+  width: 100%;
+}
+
+.formItem {
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.formItem p {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.formItem input {
+  padding-left: 20px;
+  max-width: 400px;
+}
+
+.form button {
+  color: #fff;
+  max-width: 400px;
+}
