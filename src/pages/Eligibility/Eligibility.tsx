@@ -14,22 +14,7 @@ export default function Eligibility() {
 
   useEffect(() => {
     const fetchEligibleStudents = async () => {
-      const ff = {
-        data: [
-          {
-            name: "John Freddy",
-            matric: "2021/10987",
-            image: "/student.jpg",
-            percentageAttendance: 30,
-          },
-          {
-            name: "John Freddy",
-            matric: "2021/10987",
-            image: "/student.jpg",
-            percentageAttendance: 30,
-          },
-        ],
-      };
+     
       try {
         const res = await fetch("https://backendapi.com/api/eligibility");
         if (!res.ok) throw new Error("Failed to fetch data");

@@ -1,5 +1,4 @@
 import {
-  ArchiveBoxIcon,
   CheckBadgeIcon,
   HomeIcon,
   QueueListIcon,

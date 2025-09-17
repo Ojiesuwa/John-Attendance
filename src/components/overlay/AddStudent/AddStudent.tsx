@@ -1,13 +1,13 @@
 import { XIcon } from "lucide-react";
 import styles from "./AddStudent.module.css";
-import { useState, useRef } from "react";
+import { useState, useRef, useEffect } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { toast } from "react-toastify";
 
 export default function AddStudent() {
   const [searchParams] = useSearchParams();
   const navigate = useNavigate();
-  const studentId = Number(searchParams.get("addStudentId"));
+  const [studentId, setStudentId] = useState<number | null>(null);
 
   // States
   const [name, setName] = useState("");
@@ -22,7 +22,7 @@ export default function AddStudent() {
     setPreview("");
     setImageFile(null);
     setMatric("");
-    navigate(location.pathname, { replace: true });
+    setStudentId(null);
   };
 
   // Handle image selection
@@ -54,7 +54,7 @@ export default function AddStudent() {
     formData.append("id", String(studentId));
 
     try {
-      const res = await fetch("https://backendapi.com/api/student", {
+      const res = await fetch("https://backendapi.com/api/addStudent", {
         method: "POST",
         body: formData,
       });
@@ -75,6 +75,20 @@ export default function AddStudent() {
       alert("Error creating student.");
     }
   };
+
+  useEffect(() => {
+    const interval = setInterval(async () => {
+      try {
+        const res = await fetch("https://backendapi.com/api/addStudent");
+        const data = await res.json();
+        setStudentId(data.id);
+      } catch (err) {
+        console.error("Polling failed:", err);
+      }
+    }, 5000); // poll every 5 seconds
+
+    return () => clearInterval(interval); // cleanup on unmount
+  }, []);
 
   return (
     <div

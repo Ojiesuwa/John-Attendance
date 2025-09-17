@@ -25,40 +25,7 @@ function App() {
     },
   ];
 
-  useEffect(() => {
-    const ws = new WebSocket("wss://backendapi.com/api/addStudentSocket");
-
-    ws.onopen = () => {
-      console.log("✅ WebSocket connected");
-    };
-
-    ws.onmessage = (event) => {
-      try {
-        const data = JSON.parse(event.data);
-
-        if (data && typeof data.id === "number") {
-          const url = new URL(window.location.href);
-          url.searchParams.set("addStudentId", data.id.toString());
-          window.history.pushState({}, "", url);
-          console.log("📌 Updated URL with ID:", data.id);
-        }
-      } catch (err) {
-        console.error("❌ Error parsing message:", err);
-      }
-    };
-
-    ws.onerror = (error) => {
-      console.error("❌ WebSocket error:", error);
-    };
-
-    ws.onclose = () => {
-      console.log("🔌 WebSocket disconnected");
-    };
-
-    return () => {
-      ws.close();
-    };
-  }, []);
+ 
 
   return (
     <div className={"app"}>
