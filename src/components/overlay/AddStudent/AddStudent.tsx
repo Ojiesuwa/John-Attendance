@@ -1,12 +1,10 @@
 import { XIcon } from "lucide-react";
 import styles from "./AddStudent.module.css";
 import { useState, useRef, useEffect } from "react";
-import { useNavigate, useSearchParams } from "react-router-dom";
 import { toast } from "react-toastify";
 
 export default function AddStudent() {
-  const [searchParams] = useSearchParams();
-  const navigate = useNavigate();
+
   const [studentId, setStudentId] = useState<number | null>(null);
 
   // States

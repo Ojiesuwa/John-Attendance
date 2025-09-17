@@ -7,7 +7,6 @@ import Eligibility from "./pages/Eligibility/Eligibility";
 import AddStudent from "./components/overlay/AddStudent/AddStudent";
 import { ToastContainer, Slide } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-import { useEffect } from "react";
 
 function App() {
   const routes = [
