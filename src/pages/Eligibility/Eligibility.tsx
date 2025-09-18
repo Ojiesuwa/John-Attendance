@@ -14,9 +14,10 @@ export default function Eligibility() {
 
   useEffect(() => {
     const fetchEligibleStudents = async () => {
-     
       try {
-        const res = await fetch("https://backendapi.com/api/eligibility");
+        const res = await fetch(
+          "https://fingerprint-attendance-qr45.onrender.com/api/eligibility"
+        );
         if (!res.ok) throw new Error("Failed to fetch data");
         const data: Student[] = (await res.json()).eligibility;
         setEligibleStudents(data);

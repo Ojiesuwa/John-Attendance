@@ -21,7 +21,7 @@ export default function Attendance() {
     try {
       const dateAsTimeStamp = dateStringToTimestamp(date);
       const res = await fetch(
-        `https://backendapi.com/api/attendance?date=${dateAsTimeStamp}`,
+        `https://fingerprint-attendance-qr45.onrender.com/api/attendance?date=${dateAsTimeStamp}`,
         {
           method: "GET",
         }

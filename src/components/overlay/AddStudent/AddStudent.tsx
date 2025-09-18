@@ -4,7 +4,6 @@ import { useState, useRef, useEffect } from "react";
 import { toast } from "react-toastify";
 
 export default function AddStudent() {
-
   const [studentId, setStudentId] = useState<number | null>(null);
 
   // States
@@ -52,10 +51,13 @@ export default function AddStudent() {
     formData.append("id", String(studentId));
 
     try {
-      const res = await fetch("https://backendapi.com/api/addStudent", {
-        method: "POST",
-        body: formData,
-      });
+      const res = await fetch(
+        "https://fingerprint-attendance-qr45.onrender.com/api/addStudent",
+        {
+          method: "POST",
+          body: formData,
+        }
+      );
 
       if (!res.ok) throw new Error("Failed to create student");
 
@@ -77,7 +79,9 @@ export default function AddStudent() {
   useEffect(() => {
     const interval = setInterval(async () => {
       try {
-        const res = await fetch("https://backendapi.com/api/addStudent");
+        const res = await fetch(
+          "https://fingerprint-attendance-qr45.onrender.com/api/addStudent"
+        );
         const data = await res.json();
         setStudentId(data.id);
       } catch (err) {

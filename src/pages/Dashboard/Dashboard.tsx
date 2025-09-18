@@ -30,9 +30,12 @@ export default function Dashboard() {
 
   const fetchQuickStats = async () => {
     try {
-      const res = await fetch("https://backendapi.com/api/quickstats", {
-        method: "GET",
-      });
+      const res = await fetch(
+        "https://fingerprint-attendance-qr45.onrender.com/api/quickstats",
+        {
+          method: "GET",
+        }
+      );
 
       if (res.ok) {
         const payload = (await res.json()) as unknown as QuickStats;
@@ -46,9 +49,12 @@ export default function Dashboard() {
 
   const fetchGraphData = async () => {
     try {
-      const res = await fetch("https://backendapi.com/api/graphData", {
-        method: "GET",
-      });
+      const res = await fetch(
+        "https://fingerprint-attendance-qr45.onrender.com/api/graphData",
+        {
+          method: "GET",
+        }
+      );
 
       if (res.ok) {
         const payload = (await res.json()).data as unknown as GraphData[];
