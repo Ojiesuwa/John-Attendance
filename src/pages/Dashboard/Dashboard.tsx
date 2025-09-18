@@ -39,6 +39,8 @@ export default function Dashboard() {
 
       if (res.ok) {
         const payload = (await res.json()) as unknown as QuickStats;
+        console.log(payload);
+
         setQuickStats(payload);
       }
     } catch (error) {
@@ -58,6 +60,7 @@ export default function Dashboard() {
 
       if (res.ok) {
         const payload = (await res.json()).data as unknown as GraphData[];
+        console.log(payload);
         setGraphData(payload);
       }
     } catch (error) {

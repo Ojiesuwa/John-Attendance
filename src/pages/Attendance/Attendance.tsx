@@ -29,6 +29,7 @@ export default function Attendance() {
       if (res.ok) {
         const payload = (await res.json()).attendance;
         setAttendance(payload);
+        console.log(payload);
       } else {
         setAttendance([]);
         throw Error;

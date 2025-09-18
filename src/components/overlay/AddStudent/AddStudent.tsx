@@ -48,7 +48,7 @@ export default function AddStudent() {
     formData.append("name", name);
     formData.append("matric", matric);
     formData.append("image", imageFile);
-    formData.append("id", String(studentId));
+    formData.append("fingerprintId", String(studentId));
 
     try {
       const res = await fetch(
